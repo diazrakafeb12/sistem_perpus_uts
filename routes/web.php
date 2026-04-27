@@ -9,6 +9,13 @@ use App\Http\Controllers\PetugasController;
 use App\Http\Controllers\CategoryController;
 use App\Http\Controllers\RackController;
 
+Route::get('/', function () {
+    return redirect('/login');
+});
+Route::get('/', function () {
+    return redirect('/register');
+});
+
 // Auth
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
 Route::post('/login', [AuthController::class, 'login']);
